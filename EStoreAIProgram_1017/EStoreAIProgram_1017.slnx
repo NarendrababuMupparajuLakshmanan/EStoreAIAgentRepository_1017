@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Services/" />
+  <Folder Name="/Services/Products/">
+    <Project Path="Services/Products/EStoreAI.API/EStoreAI.API.csproj" />
+    <Project Path="Services/Products/ProductAPI.Application/ProductAPI.Application.csproj" />
+    <Project Path="Services/Products/ProductAPI.Core/ProductAPI.Core.csproj" />
+    <Project Path="Services/Products/ProductAPI.Infrastrcture/ProductAPI.Infrastrcture.csproj" />
+  </Folder>
+</Solution>
