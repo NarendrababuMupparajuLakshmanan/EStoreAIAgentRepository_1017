@@ -1,0 +1,13 @@
+D:\GIT_EStoreAIAgentRepository_1017\EStoreAIProgram_1017\Services\Products\ProductAPI.Application\bin\Debug\net10.0\ProductAPI.Application.deps.json
+D:\GIT_EStoreAIAgentRepository_1017\EStoreAIProgram_1017\Services\Products\ProductAPI.Application\bin\Debug\net10.0\ProductAPI.Application.dll
+D:\GIT_EStoreAIAgentRepository_1017\EStoreAIProgram_1017\Services\Products\ProductAPI.Application\bin\Debug\net10.0\ProductAPI.Application.pdb
+D:\GIT_EStoreAIAgentRepository_1017\EStoreAIProgram_1017\Services\Products\ProductAPI.Application\obj\Debug\net10.0\ProductAPI.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\GIT_EStoreAIAgentRepository_1017\EStoreAIProgram_1017\Services\Products\ProductAPI.Application\obj\Debug\net10.0\ProductAPI.Application.AssemblyInfoInputs.cache
+D:\GIT_EStoreAIAgentRepository_1017\EStoreAIProgram_1017\Services\Products\ProductAPI.Application\obj\Debug\net10.0\ProductAPI.Application.AssemblyInfo.cs
+D:\GIT_EStoreAIAgentRepository_1017\EStoreAIProgram_1017\Services\Products\ProductAPI.Application\obj\Debug\net10.0\ProductAPI.Application.csproj.CoreCompileInputs.cache
+D:\GIT_EStoreAIAgentRepository_1017\EStoreAIProgram_1017\Services\Products\ProductAPI.Application\obj\Debug\net10.0\ProductAPI.Application.sourcelink.json
+D:\GIT_EStoreAIAgentRepository_1017\EStoreAIProgram_1017\Services\Products\ProductAPI.Application\obj\Debug\net10.0\ProductAPI.Application.dll
+D:\GIT_EStoreAIAgentRepository_1017\EStoreAIProgram_1017\Services\Products\ProductAPI.Application\obj\Debug\net10.0\refint\ProductAPI.Application.dll
+D:\GIT_EStoreAIAgentRepository_1017\EStoreAIProgram_1017\Services\Products\ProductAPI.Application\obj\Debug\net10.0\ProductAPI.Application.pdb
+D:\GIT_EStoreAIAgentRepository_1017\EStoreAIProgram_1017\Services\Products\ProductAPI.Application\obj\Debug\net10.0\ref\ProductAPI.Application.dll
+D:\GIT_EStoreAIAgentRepository_1017\EStoreAIProgram_1017\Services\Products\ProductAPI.Application\obj\Debug\net10.0\ProductA.93279703.Up2Date
