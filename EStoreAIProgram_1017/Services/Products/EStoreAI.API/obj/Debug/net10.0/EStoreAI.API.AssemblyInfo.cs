@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EStoreAI.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+79b3e669254e5624fa110e431c3157a71d8d5a97")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6e35c63b084ee5d51e265c21acaee318068011ba")]
 [assembly: System.Reflection.AssemblyProductAttribute("EStoreAI.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EStoreAI.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

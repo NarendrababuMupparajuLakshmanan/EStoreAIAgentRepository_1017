@@ -12,9 +12,13 @@
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
     <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.15" />
+    <PackageReference Include="Swashbuckle.AspNetCore.SwaggerGen" Version="10.3.1" />
+    <PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" Version="10.3.1" />
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\ProductAPI.Application\ProductAPI.Application.csproj" />
+    <ProjectReference Include="..\ProductAPI.Core\ProductAPI.Core.csproj" />
     <ProjectReference Include="..\ProductAPI.Infrastrcture\ProductAPI.Infrastrcture.csproj" />
   </ItemGroup>
 

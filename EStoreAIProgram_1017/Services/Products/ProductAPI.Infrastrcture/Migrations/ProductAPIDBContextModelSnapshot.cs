@@ -61,9 +61,50 @@ namespace ProductAPI.Infrastrcture.Migrations
                         .HasMaxLength(100)
                         .HasColumnType("nvarchar(100)");
 
+                    b.Property<int>("Quantity")
+                        .HasColumnType("int");
+
                     b.HasKey("Id");
 
                     b.ToTable("Products", (string)null);
+
+                    b.HasData(
+                        new
+                        {
+                            Id = new Guid("9753ebbb-a131-49c5-9ec3-c6c069a32dca"),
+                            BrandName = "Brand A",
+                            CategoryName = "Category X",
+                            ImageName = "product1.jpg",
+                            ImageUrl = "https://example.com/images/product1.jpg",
+                            Price = 30000m,
+                            ProductDescription = "Description for Product 1",
+                            ProductName = "Product 1",
+                            Quantity = 50
+                        },
+                        new
+                        {
+                            Id = new Guid("cd258ae3-c35c-4e07-b2d8-000104114b0c"),
+                            BrandName = "Brand B",
+                            CategoryName = "Category Y",
+                            ImageName = "product2.jpg",
+                            ImageUrl = "https://example.com/images/product2.jpg",
+                            Price = 50000m,
+                            ProductDescription = "Description for Product 2",
+                            ProductName = "Product 2",
+                            Quantity = 30
+                        },
+                        new
+                        {
+                            Id = new Guid("cb3f9b75-b0e6-4302-8487-6f9ff90a3db2"),
+                            BrandName = "Brand C",
+                            CategoryName = "Category Z",
+                            ImageName = "product3.jpg",
+                            ImageUrl = "https://example.com/images/product3.jpg",
+                            Price = 70000m,
+                            ProductDescription = "Description for Product 3",
+                            ProductName = "Product 3",
+                            Quantity = 20
+                        });
                 });
 #pragma warning restore 612, 618
         }
